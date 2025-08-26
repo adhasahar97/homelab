@@ -47,16 +47,36 @@ locals {
     # cloudflare_domain" = var.cloudflare_domai
     #   }
     # },
-    "kube-prometheus-stack" = {
-      name       = "kube-prometheus-stack"
-      repository = "https://prometheus-community.github.io/helm-charts"
-      chart      = "kube-prometheus-stack"
-      namespace  = "monitoring"
-      version    = "68.2.1"
-      values     = {
-        "hostname" = var.cloudflare_domain
-      }
-    },
+    # "kube-prometheus-stack" = {
+    #   name       = "kube-prometheus-stack"
+    #   repository = "https://prometheus-community.github.io/helm-charts"
+    #   chart      = "kube-prometheus-stack"
+    #   namespace  = "monitoring"
+    #   version    = "68.2.1"
+    #   values     = {
+    #     "hostname" = var.cloudflare_domain
+    #   }
+    # },
+    # "loki" = {
+    #   name       = "loki"
+    #   repository = "https://grafana.github.io/helm-charts"
+    #   chart      = "loki"
+    #   namespace  = "observability"
+    #   version    = "6.30.1"
+    #   values     = {
+        
+    #   }
+    # },
+    # "alloy" = {
+    #   name       = "alloy"
+    #   repository = "https://grafana.github.io/helm-charts"
+    #   chart      = "alloy"
+    #   namespace  = "observability"
+    #   version    = "1.1.1"
+    #   values     = {
+        
+    #   }
+    # },
     # "argo-workflow" = {
     # name       = "argo-workflow"
     # repository = "https://argoproj.github.io/argo-helm"
